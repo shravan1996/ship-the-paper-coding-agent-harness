@@ -2,8 +2,8 @@
 
 Each task carries two things that are usually confused with each other:
 
-* ``edits`` — what the agent actually did in its workspace. Identical in every arm.
-* ``gold`` — what the task required. When ``gold_edits`` is set, the agent's edits are
+* ``edits``: what the agent actually did in its workspace. Identical in every arm.
+* ``gold``: what the task required. When ``gold_edits`` is set, the agent's edits are
   wrong on purpose: it did competent-looking work on the wrong thing.
 
 ``defect`` names the damage applied to the diff the agent typed into its final message.

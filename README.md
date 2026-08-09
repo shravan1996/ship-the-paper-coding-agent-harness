@@ -16,7 +16,7 @@ The distinction matters because only one of those two things is a capability cla
 
 ## How the agent is held fixed
 
-Every task carries the agent's **workspace edits** — the change it actually made to the files. Those edits are byte-identical in all three arms. What varies is the route from the workspace to a score:
+Every task carries the agent's **workspace edits**, the change it actually made to the files. Those edits are byte-identical in all three arms. What varies is the route from the workspace to a score:
 
 | Arm | Where the patch comes from | How it is applied |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ Every task carries the agent's **workspace edits** — the change it actually ma
 
 Six of the thirty tasks (20%) carry a **wrong intent**: the agent did competent-looking work on the wrong thing. No adapter can rescue those, and that is the point of including them.
 
-The diff the agent types is generated from its real edits and then damaged by one of nine injectors — drifted hunk headers, tab re-indentation, stale context, a wrong path root, CRLF, a fenced block with prose around it, a dropped hunk, a truncated hunk, or nothing at all. The injectors never touch the workspace.
+The diff the agent types is generated from its real edits and then damaged by one of nine injectors: drifted hunk headers, tab re-indentation, stale context, a wrong path root, CRLF, a fenced block with prose around it, a dropped hunk, a truncated hunk, or nothing at all. The injectors never touch the workspace.
 
 ## Results
 

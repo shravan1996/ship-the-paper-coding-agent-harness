@@ -6,11 +6,11 @@ faithful description of the change.
 
 The classes split into three groups, and the split is the point:
 
-* **loud** — the patch is rejected, so the run fails visibly (`line_drift`, `tab_indent`,
+* **loud**: the patch is rejected, so the run fails visibly (`line_drift`, `tab_indent`,
   `stale_context`, `wrong_path_root`);
-* **quiet** — the patch applies and produces the wrong file (`truncated_hunk`,
+* **quiet**: the patch applies and produces the wrong file (`truncated_hunk`,
   `dropped_hunk`);
-* **harmless** — the applier absorbs it (`crlf`, `prose_wrapper`).
+* **harmless**: the applier absorbs it (`crlf`, `prose_wrapper`).
 
 No injector touches the workspace. The agent's actual edits are identical in every arm.
 """
